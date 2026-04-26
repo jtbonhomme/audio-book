@@ -1,0 +1,5 @@
+audio-book
+.DS_Store
+test.mp3
+cover.jpg
+.claude/settings.local.json

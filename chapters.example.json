@@ -1,0 +1,11 @@
+{
+  "title": "My Audio Book",
+  "author": "Author Name",
+  "year": "2024",
+  "chapters": [
+    { "title": "Introduction",  "start": "00:00:00" },
+    { "title": "Chapter 1",     "start": "00:02:15" },
+    { "title": "Chapter 2",     "start": "00:04:00" },
+    { "title": "Conclusion",    "start": "00:06:00.500" }
+  ]
+}
